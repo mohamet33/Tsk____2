@@ -6,5 +6,6 @@ public class UsingBorderLayout {
         frame.setLayout(new BorderLayout());
         JLabel title = new JLabel("My Music Genre", SwingConstants.CENTER);
         title.setFont(new Font("Serif", Font.BOLD, 22));
+        frame.add(title, BorderLayout.NORTH);
     }
     }
